@@ -123,6 +123,9 @@ RobustPVOS/
 
 This codebase builds on [SAM 2](https://github.com/facebookresearch/sam2) (Meta, Apache 2.0). The gated-rank adapter follows GaRA-SAM (Lee et al., NeurIPS 2025).
 
+## Original repository
+This repository is a copy of [sohyun-l/RobustPVOS](https://github.com/sohyun-l/RobustPVOS), maintained under the POSTECH CVLab (Prof. Suha Kwak) organization for the AI Guardians project.
+
 ## License
 
 Apache 2.0 — see [`LICENSE`](LICENSE).
